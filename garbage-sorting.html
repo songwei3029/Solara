@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="垃圾分类回收环保宣传 - 学习垃圾分类知识，保护我们的地球">
+    <title>垃圾分类回收 | 环保从我做起</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/garbage-sorting.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>环保分类</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#categories">分类知识</a></li>
+                <li><a href="#tips">环保建议</a></li>
+                <li><a href="#quiz">互动测试</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主页横幅 -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">垃圾分类 从我做起</h1>
+            <p class="hero-subtitle">保护环境，创造美好未来</p>
+            <div class="hero-icons">
+                <div class="hero-icon">
+                    <i class="fas fa-recycle"></i>
+                    <span>循环利用</span>
+                </div>
+                <div class="hero-icon">
+                    <i class="fas fa-leaf"></i>
+                    <span>绿色生活</span>
+                </div>
+                <div class="hero-icon">
+                    <i class="fas fa-earth-asia"></i>
+                    <span>保护地球</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- 垃圾分类知识 -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">垃圾分类基础知识</h2>
+            <p class="section-subtitle">了解四大垃圾分类，正确投放垃圾</p>
+            
+            <div class="category-grid">
+                <!-- 可回收垃圾 -->
+                <div class="category-card recyclable">
+                    <div class="card-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3 class="card-title">可回收垃圾</h3>
+                    <p class="card-description">可循环利用的废弃物</p>
+                    <ul class="card-list">
+                        <li><i class="fas fa-check"></i> 纸类：报纸、书本、纸箱</li>
+                        <li><i class="fas fa-check"></i> 塑料：塑料瓶、塑料袋</li>
+                        <li><i class="fas fa-check"></i> 金属：易拉罐、金属制品</li>
+                        <li><i class="fas fa-check"></i> 玻璃：玻璃瓶、玻璃器皿</li>
+                        <li><i class="fas fa-check"></i> 织物：旧衣物、布料</li>
+                    </ul>
+                    <div class="card-bin">
+                        <i class="fas fa-trash-can"></i>
+                        <span>蓝色垃圾桶</span>
+                    </div>
+                </div>
+
+                <!-- 有害垃圾 -->
+                <div class="category-card hazardous">
+                    <div class="card-icon">
+                        <i class="fas fa-skull-crossbones"></i>
+                    </div>
+                    <h3 class="card-title">有害垃圾</h3>
+                    <p class="card-description">对环境有害的废弃物</p>
+                    <ul class="card-list">
+                        <li><i class="fas fa-check"></i> 电池：干电池、蓄电池</li>
+                        <li><i class="fas fa-check"></i> 灯管：荧光灯、节能灯</li>
+                        <li><i class="fas fa-check"></i> 药品：过期药物</li>
+                        <li><i class="fas fa-check"></i> 油漆：涂料、溶剂</li>
+                        <li><i class="fas fa-check"></i> 电子产品：废旧电器</li>
+                    </ul>
+                    <div class="card-bin">
+                        <i class="fas fa-trash-can"></i>
+                        <span>红色垃圾桶</span>
+                    </div>
+                </div>
+
+                <!-- 厨余垃圾 -->
+                <div class="category-card kitchen">
+                    <div class="card-icon">
+                        <i class="fas fa-apple-whole"></i>
+                    </div>
+                    <h3 class="card-title">厨余垃圾</h3>
+                    <p class="card-description">易腐烂的生物质废弃物</p>
+                    <ul class="card-list">
+                        <li><i class="fas fa-check"></i> 剩菜剩饭、食物残渣</li>
+                        <li><i class="fas fa-check"></i> 瓜皮果核、果壳</li>
+                        <li><i class="fas fa-check"></i> 过期食品、茶叶渣</li>
+                        <li><i class="fas fa-check"></i> 花卉植物、中药残渣</li>
+                        <li><i class="fas fa-check"></i> 动物内脏、骨头</li>
+                    </ul>
+                    <div class="card-bin">
+                        <i class="fas fa-trash-can"></i>
+                        <span>绿色垃圾桶</span>
+                    </div>
+                </div>
+
+                <!-- 其他垃圾 -->
+                <div class="category-card other">
+                    <div class="card-icon">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                    <h3 class="card-title">其他垃圾</h3>
+                    <p class="card-description">除上述之外的废弃物</p>
+                    <ul class="card-list">
+                        <li><i class="fas fa-check"></i> 污染纸张、复写纸</li>
+                        <li><i class="fas fa-check"></i> 一次性餐具、污损塑料</li>
+                        <li><i class="fas fa-check"></i> 烟蒂、尘土</li>
+                        <li><i class="fas fa-check"></i> 陶瓷、破损器具</li>
+                        <li><i class="fas fa-check"></i> 毛发、宠物粪便</li>
+                    </ul>
+                    <div class="card-bin">
+                        <i class="fas fa-trash-can"></i>
+                        <span>灰色/黑色垃圾桶</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 环保小知识 -->
+    <section class="tips" id="tips">
+        <div class="container">
+            <h2 class="section-title">环保小知识与建议</h2>
+            <p class="section-subtitle">践行环保理念，从生活小事做起</p>
+            
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-bag-shopping"></i>
+                    </div>
+                    <h3>减少使用塑料袋</h3>
+                    <p>购物时使用环保购物袋，减少一次性塑料袋的使用。每年可减少数千个塑料袋的消耗。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-bottle-water"></i>
+                    </div>
+                    <h3>自带水杯</h3>
+                    <p>外出携带可重复使用的水杯，减少购买瓶装水，既环保又经济。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>节约用电</h3>
+                    <p>随手关灯，使用节能灯具，不用电器时拔掉插头，积少成多节约能源。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>节约用水</h3>
+                    <p>洗菜水可用来浇花，洗衣水可用来拖地，充分利用每一滴水资源。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>纸张双面使用</h3>
+                    <p>打印文件时使用双面打印，废纸背面可做草稿纸，减少纸张浪费。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <h3>绿色出行</h3>
+                    <p>短途出行选择步行或骑自行车，长途优先选择公共交通，减少碳排放。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>光盘行动</h3>
+                    <p>适量点餐，不浪费食物，剩余食物打包带走，珍惜每一粒粮食。</p>
+                </div>
+
+                <div class="tip-card">
+                    <div class="tip-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>种植绿植</h3>
+                    <p>在家中或办公室种植绿色植物，净化空气，美化环境，提升生活品质。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类指南对比 -->
+    <section class="guide">
+        <div class="container">
+            <h2 class="section-title">垃圾分类实用指南</h2>
+            <p class="section-subtitle">常见物品分类对照表</p>
+            
+            <div class="guide-table">
+                <div class="guide-row guide-header">
+                    <div class="guide-cell">物品</div>
+                    <div class="guide-cell">分类</div>
+                    <div class="guide-cell">原因</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">矿泉水瓶</div>
+                    <div class="guide-cell"><span class="badge recyclable">可回收</span></div>
+                    <div class="guide-cell">塑料材质可回收利用</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">废电池</div>
+                    <div class="guide-cell"><span class="badge hazardous">有害垃圾</span></div>
+                    <div class="guide-cell">含有重金属等有害物质</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">苹果核</div>
+                    <div class="guide-cell"><span class="badge kitchen">厨余垃圾</span></div>
+                    <div class="guide-cell">易腐烂的生物质</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">烟蒂</div>
+                    <div class="guide-cell"><span class="badge other">其他垃圾</span></div>
+                    <div class="guide-cell">难以回收且有污染</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">旧报纸</div>
+                    <div class="guide-cell"><span class="badge recyclable">可回收</span></div>
+                    <div class="guide-cell">纸张可再生利用</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">过期药品</div>
+                    <div class="guide-cell"><span class="badge hazardous">有害垃圾</span></div>
+                    <div class="guide-cell">含有化学成分，需特殊处理</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">剩饭剩菜</div>
+                    <div class="guide-cell"><span class="badge kitchen">厨余垃圾</span></div>
+                    <div class="guide-cell">食物残渣易腐烂</div>
+                </div>
+                <div class="guide-row">
+                    <div class="guide-cell">陶瓷碎片</div>
+                    <div class="guide-cell"><span class="badge other">其他垃圾</span></div>
+                    <div class="guide-cell">无法回收利用</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 互动测试 -->
+    <section class="quiz" id="quiz">
+        <div class="container">
+            <h2 class="section-title">垃圾分类小测试</h2>
+            <p class="section-subtitle">测试一下你的垃圾分类知识吧！</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-question" id="quizQuestion">
+                    <h3 class="question-text">请选择以下物品应投放到哪个垃圾桶？</h3>
+                    <div class="item-display">
+                        <div class="item-icon" id="itemIcon">
+                            <i class="fas fa-question"></i>
+                        </div>
+                        <p class="item-name" id="itemName">点击"开始测试"</p>
+                    </div>
+                </div>
+                
+                <div class="quiz-options">
+                    <button class="quiz-btn recyclable" data-type="recyclable">
+                        <i class="fas fa-recycle"></i>
+                        <span>可回收垃圾</span>
+                    </button>
+                    <button class="quiz-btn hazardous" data-type="hazardous">
+                        <i class="fas fa-skull-crossbones"></i>
+                        <span>有害垃圾</span>
+                    </button>
+                    <button class="quiz-btn kitchen" data-type="kitchen">
+                        <i class="fas fa-apple-whole"></i>
+                        <span>厨余垃圾</span>
+                    </button>
+                    <button class="quiz-btn other" data-type="other">
+                        <i class="fas fa-trash"></i>
+                        <span>其他垃圾</span>
+                    </button>
+                </div>
+                
+                <div class="quiz-result" id="quizResult">
+                    <p class="result-text"></p>
+                </div>
+                
+                <div class="quiz-controls">
+                    <button class="btn-primary" id="startQuiz">开始测试</button>
+                    <button class="btn-secondary" id="nextQuestion" style="display: none;">下一题</button>
+                </div>
+                
+                <div class="quiz-score">
+                    <p>答对：<span id="correctCount">0</span> 题</p>
+                    <p>答错：<span id="wrongCount">0</span> 题</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 环保数据展示 -->
+    <section class="stats">
+        <div class="container">
+            <h2 class="section-title">垃圾分类的重要性</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">60%</div>
+                    <p class="stat-label">垃圾可回收利用</p>
+                    <p class="stat-desc">正确分类可让60%的垃圾变废为宝</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30%</div>
+                    <p class="stat-label">减少碳排放</p>
+                    <p class="stat-desc">垃圾分类可减少30%的碳排放量</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">70%</div>
+                    <p class="stat-label">延长填埋场寿命</p>
+                    <p class="stat-desc">有效分类可延长填埋场70%的使用寿命</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1吨</div>
+                    <p class="stat-label">节约资源</p>
+                    <p class="stat-desc">回收1吨废纸可节约17棵树木</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-leaf"></i> 环保分类</h3>
+                    <p>垃圾分类，从我做起<br>保护环境，人人有责</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#home">首页</a></li>
+                        <li><a href="#categories">分类知识</a></li>
+                        <li><a href="#tips">环保建议</a></li>
+                        <li><a href="#quiz">互动测试</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@eco-sorting.com</li>
+                        <li><i class="fas fa-phone"></i> 400-888-6666</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 中国环保中心</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>关注我们</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                        <a href="#"><i class="fab fa-bilibili"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 垃圾分类环保宣传网. 保护环境，从垃圾分类开始</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/garbage-sorting.js"></script>
+</body>
+</html>
